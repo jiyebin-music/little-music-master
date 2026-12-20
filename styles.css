@@ -116,6 +116,7 @@ section[id]{scroll-margin-top:82px}
 .mobile-nav[hidden]{display:none}
 .mobile-nav a{display:block;padding:12px 14px;border:1.5px solid var(--ink);border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;color:var(--ink);background:var(--paper2)}
 .mobile-nav a:last-child{grid-column:1 / -1;background:var(--cobalt);color:#fff;border-color:var(--cobalt);text-align:center;font-weight:800}
+.mobile-nav a:nth-child(5){grid-column:1 / -1}
 .mobile-nav a:active{transform:translateY(1px)}
 
 /* ── 띠 배너 ── */
