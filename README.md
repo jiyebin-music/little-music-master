@@ -7,8 +7,8 @@ GitHub Pages 주소: <https://jiyebin-music.github.io/little-music-master/>
 - `index.html` — 7개 섹션 (히어로 · 세 가지 약속 · 요금 · 웹 게임 3종 · 워크지&합주 악보 · 월간 테마 · 문의/7일 무료체험)
 - `styles.css` — 에디토리얼/매거진 스타일 반응형 디자인 (Pretendard + 나눔명조 자체 호스팅)
 - `app.js` — 링크 설정(`CONFIG`) · 모바일 메뉴 · 스크롤 등장 모션 · 미리 보기 확대 · 신청 문구 복사
-- `assets/lmm-2027-01-taste.pdf` — 1월호 무료체험 맛보기 PDF (7쪽)
-- `assets/img/` — 1월호 표지와 워크지·악보 미리 보기 (webp)
+- `assets/lmm-2027-01-taste.pdf` — 1월호 겨울밤 무료체험 PDF (13쪽: 초급·중급·고급 워크지 + 교사용 정답 + 피아노·바이올린·첼로·트리오 합주 악보)
+- `assets/img/` — 1월호 겨울밤 표지와 수준별 워크지·합주 악보 미리 보기 (webp)
 - `assets/fonts/` — 사이트에 쓰인 글자만 추린 Pretendard / Nanum Myeongjo WOFF
 - `assets/star.svg`, `assets/cloud.svg`, `assets/favicon.svg` — 브랜드 별이 캐릭터
 

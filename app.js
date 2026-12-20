@@ -159,7 +159,7 @@ const CONFIG = {
     });
   }
 
-  /* ── 6. 맛보기 PDF 용량 표시 ── */
+  /* ── 6. 무료체험 PDF 용량 표시 ── */
   var sizeEl = $('[data-taste-size]');
   var tasteLink = $('[data-taste]');
   if (sizeEl && tasteLink && window.fetch) {
